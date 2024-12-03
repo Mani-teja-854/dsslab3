@@ -1,0 +1,11 @@
+go into server file first an run this command
+npm start
+then open another cmd and go into dsslab folder and run this command
+npm run dev
+to use database you need to use docker in which i have my postgresql database
+make sure u have node and npm installed
+run these commands to download required packages
+npm install axios
+npm install bcrypt
+npm install jsonwebtoken
+in both server folder and dsslab folder cmds
